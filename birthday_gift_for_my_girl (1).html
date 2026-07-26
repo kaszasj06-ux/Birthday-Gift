@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday, My Love ❤️</title>
+<style>
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    min-height: 100vh;
+    overflow: hidden;
+    font-family: "Trebuchet MS", system-ui, sans-serif;
+    background: radial-gradient(circle at top, #fff0f7 0%, #ffd6e8 38%, #f6a9c8 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #5b2340;
+  }
+  .scene {
+    width: min(92vw, 700px);
+    text-align: center;
+    position: relative;
+    z-index: 2;
+  }
+  h1 {
+    margin: 0 0 8px;
+    font-size: clamp(2rem, 7vw, 4rem);
+    color: #b51f65;
+    text-shadow: 0 3px 12px rgba(181,31,101,.18);
+  }
+  .hint {
+    margin: 0 0 30px;
+    font-size: 1.05rem;
+    color: #7b3a59;
+  }
+  .gift-wrap {
+    width: 280px;
+    height: 270px;
+    margin: 0 auto;
+    position: relative;
+    cursor: pointer;
+    filter: drop-shadow(0 18px 20px rgba(126, 34, 80, .2));
+    transition: transform .25s ease;
+  }
+  .gift-wrap:hover { transform: translateY(-6px) scale(1.02); }
+  .box {
+    position: absolute;
+    left: 25px;
+    bottom: 10px;
+    width: 230px;
+    height: 170px;
+    background: linear-gradient(135deg, #ff6fa9, #e93678);
+    border-radius: 8px;
+    border: 4px solid rgba(255,255,255,.55);
+  }
+  .box::before {
+    content: "";
+    position: absolute;
+    left: 92px;
+    top: 0;
+    width: 42px;
+    height: 100%;
+    background: rgba(255, 239, 175, .95);
+  }
+  .lid {
+    position: absolute;
+    left: 10px;
+    top: 55px;
+    width: 260px;
+    height: 55px;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #ff86b6, #ed3f80);
+    border: 4px solid rgba(255,255,255,.65);
+    z-index: 3;
+    transition: transform 1s cubic-bezier(.2,.8,.2,1), opacity .5s;
+    transform-origin: 50% 100%;
+  }
+  .lid::after {
+    content: "";
+    position: absolute;
+    left: 109px;
+    top: 0;
+    width: 42px;
+    height: 100%;
+    background: rgba(255, 239, 175, .95);
+  }
+  .bow {
+    position: absolute;
+    left: 105px;
+    top: 18px;
+    width: 70px;
+    height: 60px;
+    z-index: 5;
+  }
+  .bow::before, .bow::after {
+    content: "";
+    position: absolute;
+    width: 43px;
+    height: 32px;
+    background: #ffd86b;
+    border: 3px solid #fff1b4;
+    border-radius: 50% 50% 45% 10%;
+    top: 0;
+  }
+  .bow::before { left: 0; transform: rotate(25deg); }
+  .bow::after { right: 0; transform: rotate(-25deg); }
+  .knot {
+    position: absolute;
+    width: 25px;
+    height: 25px;
+    left: 22px;
+    top: 18px;
+    border-radius: 50%;
+    background: #ffc83d;
+    border: 3px solid #fff1b4;
+    z-index: 2;
+  }
+  .card {
+    display: none;
+    margin: 20px auto 0;
+    max-height: 68vh;
+    overflow: auto;
+    text-align: left;
+    background: rgba(255,255,255,.94);
+    border: 3px solid #ffb6d3;
+    border-radius: 24px;
+    padding: clamp(22px, 5vw, 42px);
+    box-shadow: 0 20px 50px rgba(126,34,80,.22);
+    animation: appear .8s ease forwards;
+  }
+  .card h2 {
+    text-align: center;
+    color: #d52970;
+    margin: 0 0 18px;
+    font-size: clamp(1.7rem, 5vw, 2.6rem);
+  }
+  .message {
+    white-space: pre-line;
+    font-size: clamp(1rem, 2.6vw, 1.18rem);
+    line-height: 1.75;
+  }
+  .kiss {
+    text-align: center;
+    font-size: 1.6rem;
+    margin-top: 18px;
+  }
+  .opened .lid {
+    transform: translateY(-125px) rotate(-10deg);
+    opacity: .96;
+  }
+  .opened .bow { transform: translateY(-125px) rotate(-10deg); transition: 1s ease; }
+  .opened .gift-wrap { pointer-events: none; }
+  .opened .card { display: block; }
+  .opened h1, .opened .hint, .opened .gift-wrap { display: none; }
+  .heart {
+    position: fixed;
+    font-size: 22px;
+    animation: float 7s linear infinite;
+    opacity: .7;
+    z-index: 1;
+  }
+  @keyframes appear {
+    from { opacity: 0; transform: translateY(30px) scale(.95); }
+    to { opacity: 1; transform: translateY(0) scale(1); }
+  }
+  @keyframes float {
+    from { transform: translateY(110vh) rotate(0deg); }
+    to { transform: translateY(-15vh) rotate(360deg); }
+  }
+  @media (max-width: 600px) {
+    .gift-wrap { transform: scale(.85); margin-top: -10px; margin-bottom: -20px; }
+    .gift-wrap:hover { transform: scale(.87); }
+    .card { max-height: 78vh; }
+  }
+</style>
+</head>
+<body>
+<div class="heart" style="left:8%;animation-delay:0s">💗</div>
+<div class="heart" style="left:24%;animation-delay:2s">💕</div>
+<div class="heart" style="left:43%;animation-delay:4s">💖</div>
+<div class="heart" style="left:65%;animation-delay:1s">💗</div>
+<div class="heart" style="left:84%;animation-delay:3s">💕</div>
+
+<main class="scene" id="scene">
+  <h1>Happy Birthday, Babyyyy! 🎂❤️</h1>
+  <p class="hint">I have a little surprise for you... Click the present! 🎁</p>
+
+  <div class="gift-wrap" id="gift" aria-label="Open your birthday present" role="button" tabindex="0">
+    <div class="bow"><div class="knot"></div></div>
+    <div class="lid"></div>
+    <div class="box"></div>
+  </div>
+
+  <section class="card">
+    <h2>For My Beautiful Girl ❤️</h2>
+    <div class="message">BABYYYYY! Happy birthday to my beautiful girl!!!! I hope you have the most amazing birthday ever! I just want you to know how incredibly lucky I feel to have you in my life. Having you by my side means more to me than I could ever properly explain, and I’m so grateful for every single moment, every conversation, every laugh, and every memory we’ve made together.
+
+You are such a special person to me, and I honestly don’t know what I would do without you. I feel so lucky that out of everyone in this world, I get to call you my girl. You make my life so much better just by being in it, and I hope you always remember how loved and appreciated you are.
+
+You honestly make even the most boring days feel so good just because I get to spend them with you. Your smile, your laugh, just you. Everything about you makes me so happy, and I fall for you all over again every single day. I don’t think I’ll ever be able to tell you enough just how much you actually mean to me.
+
+I love all the little things too, the way you get excited about the smallest stuff, how you always know exactly what to say or do to make me feel better, and how safe I feel when I’m with you. You’re my favourite person in the whole world, and I’m so proud to be yours.
+
+I promise I’ll always be right here for you, through everything, the good and the bad days, and anything else that comes our way. I’ll keep loving you, looking after you, and reminding you how amazing you are every single day, not just today. You really are my everything.
+
+I hope this new year of your life brings you everything you wish for and so much happiness. You deserve nothing but the absolute best, and I’ll always be so proud of you and everything you do. I love you so, so much, and I’m beyond grateful that I get to experience life with you. Happy birthday, my love. </div>
+    <div class="kiss">MMMMWAAAHHHHH ❤️❤️❤️</div>
+  </section>
+</main>
+
+<script>
+  const scene = document.getElementById("scene");
+  const gift = document.getElementById("gift");
+  function openGift() {
+    scene.classList.add("opened");
+    window.scrollTo({top: 0, behavior: "smooth"});
+  }
+  gift.addEventListener("click", openGift);
+  gift.addEventListener("keydown", e => {
+    if (e.key === "Enter" || e.key === " ") openGift();
+  });
+</script>
+</body>
+</html>
